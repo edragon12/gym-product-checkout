@@ -2,7 +2,7 @@
 
 ## Supported release
 
-The current reusable release is 2.2.0.
+The current reusable release is 2.3.0.
 
 ## Payment verification
 
@@ -11,13 +11,13 @@ claim from the customer, not proof of payment. Staff should compare the buyer,
 amount, and note in Venmo before marking a transaction received.
 
 Never store a Venmo password, access token, bank credential, or API secret in
-this plugin.
+this plugin. Returning from Venmo must never mark a sale paid by itself.
 
 ## WordPress access
 
 - Keep WordPress, PHP, this plugin, and other plugins patched.
 - Use HTTPS and strong unique passwords.
-- Give store staff the Gym Store Cashier role instead of Administrator.
+- Give store staff the Store Cashier role instead of Administrator.
 - Restrict WordPress administration with multifactor authentication where
   available.
 - Back up the database before plugin upgrades.

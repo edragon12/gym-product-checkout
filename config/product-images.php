@@ -6,5 +6,5 @@
  * you own or have permission to redistribute.
  */
 return [
-    // 'Protein Bar' => 'protein-bar.jpg',
+    // 'Bottled Water' => 'bottled-water.jpg',
 ];
