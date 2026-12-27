@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HonorBox
  * Description: Lightweight self-checkout and honor-system store for gyms, studios, offices, farm stands, salons, clubs, and pop-ups, with Venmo handoff, staff verification, discounts, and sales reporting.
- * Version: 2.3.0
+ * Version: 2.3.1
  * Author: Community contributors
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -16,7 +16,7 @@ if (defined('CSW_STORE_LOADED')) return;
 define('CSW_STORE_LOADED', true);
 
 final class CSW_Store {
-    const VERSION = '2.3.0';
+    const VERSION = '2.3.1';
     const CAP = 'csw_manage_store';
     const STAFF_DISCOUNT_PERCENT = 30;
 

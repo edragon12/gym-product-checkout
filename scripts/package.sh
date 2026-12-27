@@ -18,5 +18,5 @@ cp "$repo_root/readme.txt" "$plugin_dir/"
 cp -R "$repo_root/assets" "$plugin_dir/"
 cp -R "$repo_root/config" "$plugin_dir/"
 
-(cd "$temporary_root" && zip -qrFS "$release_dir/honorbox-2.3.0.zip" honorbox)
-printf 'Created %s\n' "$release_dir/honorbox-2.3.0.zip"
+(cd "$temporary_root" && zip -qrFS "$release_dir/honorbox-2.3.1.zip" honorbox)
+printf 'Created %s\n' "$release_dir/honorbox-2.3.1.zip"

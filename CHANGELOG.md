@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.1
+
+- Improved storefront and cashier readability after an Impeccable detect pass:
+  higher contrast, Atkinson Hyperlegible type, larger tap targets, and clearer
+  headings.
+- Removed decorative heading labels, product index numbers, and nested product
+  image cards that made the counter harder to scan.
+- Kept `[honorbox]`, `[gym_venmo_checkout]`, internal `csw_` storage, and the
+  Venmo verification flow unchanged.
+
 ## 2.3.0
 
 - Renamed the public plugin to **HonorBox**, a lightweight self-checkout and

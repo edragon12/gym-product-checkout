@@ -2,7 +2,7 @@
 Contributors: community
 Requires at least: 6.2
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,9 @@ payment. Staff must verify each payment in Venmo before marking it received.
 A customer returning from Venmo is not treated as proof of payment.
 
 == Changelog ==
+
+= 2.3.1 =
+* Improved storefront contrast, type, tap targets, and heading hierarchy.
 
 = 2.3.0 =
 * Renamed the plugin to HonorBox and generalized the sample catalog and

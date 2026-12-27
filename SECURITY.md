@@ -2,7 +2,7 @@
 
 ## Supported release
 
-The current reusable release is 2.3.0.
+The current reusable release is 2.3.1.
 
 ## Payment verification
 

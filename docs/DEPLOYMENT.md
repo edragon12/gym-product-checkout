@@ -55,7 +55,7 @@ chmod +x scripts/package.sh
 ./scripts/package.sh
 ```
 
-Upload `dist/honorbox-2.3.0.zip` through **Plugins → Add New Plugin → Upload
+Upload `dist/honorbox-2.3.1.zip` through **Plugins → Add New Plugin → Upload
 Plugin**. When updating, WordPress may ask whether to replace the current
 plugin with the uploaded version. A ZIP whose folder name changed can install
 as a second plugin; deactivate the old copy after confirming the new one works.
