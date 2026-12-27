@@ -4,12 +4,15 @@
  *
  * Each price is stored in cents to avoid floating-point rounding errors.
  * The storefront automatically sorts these products alphabetically.
+ *
+ * Replace these sample items with the products sold at your gym, studio,
+ * office, farm stand, salon, club, or pop-up.
  */
 return [
-    ['Drop-in', 2500],
-    ['Electrolyte Single', 200],
-    ['Protein Bar', 300],
-    ['T-shirt', 2500],
-    ['Water', 100],
-    ['Weekly Unlimited', 6500],
+    ['Bottled Water', 150],
+    ['Coffee', 300],
+    ['Granola Bar', 250],
+    ['Hand Soap', 600],
+    ['Notebook', 400],
+    ['T-shirt', 2000],
 ];
